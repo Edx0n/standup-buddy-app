@@ -1,0 +1,1 @@
+export interface StandupEntry { id: string; author: string; yesterday: string; today: string; blockers: string; date: string; }
